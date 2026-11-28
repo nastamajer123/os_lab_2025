@@ -1,3 +1,10 @@
-#!/bin/sh
+#!/bin/bash
 
-echo "Hello, world!"
+echo "Current path:"
+pwd
+
+echo "Current date and time:"
+date
+
+echo "PATH:"
+echo "$PATH"
